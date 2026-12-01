@@ -1,33 +1,33 @@
 {
-  "updated_at": "2026-12-01T08:57:36.557280+00:00",
+  "updated_at": "2026-12-01T13:53:00.444237+00:00",
   "currency": "CZK",
   "cash": 26.19,
-  "market_value": 50.41,
-  "cost": null,
-  "pnl": null,
-  "percent": null,
-  "cost_basis_complete": false,
+  "market_value": 50.57,
+  "cost": 51.42,
+  "pnl": -0.85,
+  "percent": -1.65,
+  "cost_basis_complete": true,
   "positions": [
     {
       "ticker": "HPQ",
       "quantity": 0.037,
-      "entry_price_usd": null,
+      "entry_price_usd": 31.08108108,
       "current_price_usd": 30.66,
-      "entry_value": null,
-      "market_value": 25.28,
-      "pnl": null,
-      "percent": null,
+      "entry_value": 25.71,
+      "market_value": 25.36,
+      "pnl": -0.35,
+      "percent": -1.35,
       "bought_at": null
     },
     {
       "ticker": "EPR",
       "quantity": 0.019,
-      "entry_price_usd": null,
+      "entry_price_usd": 60.52631579,
       "current_price_usd": 59.35,
-      "entry_value": null,
-      "market_value": 25.13,
-      "pnl": null,
-      "percent": null,
+      "entry_value": 25.71,
+      "market_value": 25.21,
+      "pnl": -0.5,
+      "percent": -1.94,
       "bought_at": null
     }
   ],
@@ -111,6 +111,11 @@
       "timestamp": "2026-11-27T02:12:48.923549+00:00",
       "pnl": 0,
       "percent": 0.0
+    },
+    {
+      "timestamp": "2026-12-01T13:53:00.444237+00:00",
+      "pnl": -0.85,
+      "percent": -1.65
     }
   ]
 }
