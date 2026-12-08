@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-08T04:08:04.498155+00:00",
+  "updated_at": "2026-12-08T06:26:45.207078+00:00",
   "currency": "CZK",
   "cash": 26.19,
-  "market_value": 51.8,
+  "market_value": 51.78,
   "cost": 51.64,
   "pnl": 0.14,
   "percent": 0.27,
@@ -14,7 +14,7 @@
       "entry_price_usd": 31.08108108,
       "current_price_usd": 31.23,
       "entry_value": 25.82,
-      "market_value": 25.95,
+      "market_value": 25.94,
       "pnl": 0.12,
       "percent": 0.48,
       "bought_at": null
@@ -25,7 +25,7 @@
       "entry_price_usd": 60.52631579,
       "current_price_usd": 60.58,
       "entry_value": 25.82,
-      "market_value": 25.85,
+      "market_value": 25.84,
       "pnl": 0.02,
       "percent": 0.09,
       "bought_at": null
@@ -164,6 +164,11 @@
     },
     {
       "timestamp": "2026-12-08T04:08:04.498155+00:00",
+      "pnl": 0.14,
+      "percent": 0.27
+    },
+    {
+      "timestamp": "2026-12-08T06:26:45.207078+00:00",
       "pnl": 0.14,
       "percent": 0.27
     }
