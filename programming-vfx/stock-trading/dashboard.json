@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-22T01:22:31.873085+00:00",
+  "updated_at": "2026-12-22T20:56:30.925428+00:00",
   "currency": "CZK",
   "cash": 50.67,
-  "market_value": 26.79,
-  "cost": 25.15,
-  "pnl": 1.64,
-  "percent": 6.52,
+  "market_value": 26.05,
+  "cost": 25.13,
+  "pnl": 0.92,
+  "percent": 3.66,
   "cost_basis_complete": true,
   "positions": [
     {
       "ticker": "NOK",
       "quantity": 0.14,
       "entry_price_usd": 7.85714286,
-      "current_price_usd": 8.37,
-      "entry_value": 25.15,
-      "market_value": 26.79,
-      "pnl": 1.64,
-      "percent": 6.53,
+      "current_price_usd": 8.145,
+      "entry_value": 25.13,
+      "market_value": 26.05,
+      "pnl": 0.92,
+      "percent": 3.66,
       "bought_at": null
     }
   ],
@@ -325,6 +325,16 @@
       "timestamp": "2026-12-22T01:22:31.873085+00:00",
       "pnl": 1.64,
       "percent": 6.52
+    },
+    {
+      "timestamp": "2026-12-22T20:43:45.813796+00:00",
+      "pnl": 0.88,
+      "percent": 3.5
+    },
+    {
+      "timestamp": "2026-12-22T20:56:30.925428+00:00",
+      "pnl": 0.92,
+      "percent": 3.66
     }
   ]
 }
