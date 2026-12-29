@@ -1,33 +1,33 @@
 {
-  "updated_at": "2026-12-25T23:21:19.392926+00:00",
+  "updated_at": "2026-12-29T00:17:16.797688+00:00",
   "currency": "CZK",
   "cash": 25.53,
-  "market_value": 51.52,
-  "cost": 50.09,
-  "pnl": 1.43,
-  "percent": 2.85,
+  "market_value": 51.2,
+  "cost": 50.54,
+  "pnl": 0.67,
+  "percent": 1.33,
   "cost_basis_complete": true,
   "positions": [
     {
       "ticker": "CCL",
       "quantity": 0.036,
-      "entry_price_usd": 30.415,
-      "current_price_usd": 30.51,
-      "entry_value": 24.99,
-      "market_value": 25.07,
-      "pnl": 0.08,
-      "percent": 0.31,
-      "bought_at": "2026-12-23T20:35:37.472509"
+      "entry_price_usd": 30.55555556,
+      "current_price_usd": 29.92,
+      "entry_value": 25.27,
+      "market_value": 24.74,
+      "pnl": -0.53,
+      "percent": -2.08,
+      "bought_at": null
     },
     {
       "ticker": "NOK",
       "quantity": 0.14,
       "entry_price_usd": 7.85714286,
-      "current_price_usd": 8.28,
-      "entry_value": 25.1,
-      "market_value": 26.45,
-      "pnl": 1.35,
-      "percent": 5.38,
+      "current_price_usd": 8.23,
+      "entry_value": 25.27,
+      "market_value": 26.46,
+      "pnl": 1.2,
+      "percent": 4.75,
       "bought_at": null
     }
   ],
@@ -401,6 +401,16 @@
       "timestamp": "2026-12-25T23:21:19.392926+00:00",
       "pnl": 1.43,
       "percent": 2.85
+    },
+    {
+      "timestamp": "2026-12-29T00:07:32.803724+00:00",
+      "pnl": 0.67,
+      "percent": 1.33
+    },
+    {
+      "timestamp": "2026-12-29T00:17:16.797688+00:00",
+      "pnl": 0.67,
+      "percent": 1.33
     }
   ]
 }
